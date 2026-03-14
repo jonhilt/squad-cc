@@ -1,0 +1,22 @@
+{
+  "name": "squad-cc",
+  "version": "0.1.0",
+  "description": "Persistent AI agent teams for Claude Code projects",
+  "bin": {
+    "squad-cc": "./bin/squad-cc.mjs"
+  },
+  "keywords": [
+    "claude-code",
+    "ai-agents",
+    "agent-teams",
+    "squad",
+    "claude"
+  ],
+  "license": "MIT",
+  "files": [
+    "bin/",
+    "skills/",
+    "hooks/",
+    "install.sh"
+  ]
+}
