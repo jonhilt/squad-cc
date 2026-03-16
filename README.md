@@ -31,7 +31,7 @@ npx squad-cc install --path /path/to/repo
 Or clone and use the shell script:
 
 ```bash
-git clone https://github.com/yourusername/squad-cc.git
+git clone https://github.com/jonhilt/squad-cc.git
 cd squad-cc
 ./install.sh .          # current project
 ./install.sh --global   # all projects
